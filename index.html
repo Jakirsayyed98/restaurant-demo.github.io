@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMINARY — Fine Dining Experience</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">LUMINARY</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Reserve</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="/images/hero.jpg" alt="Restaurant ambiance" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Est. 2018 · Mumbai</p>
+      <h1 class="hero-title reveal-up delay-1">
+        Where Every<br /><em>Plate Tells</em><br />A Story
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        An avant-garde dining sanctuary fusing ancient Indian spice routes with modern culinary artistry.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-ghost">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="section-label">Our Philosophy</p>
+          <h2 class="section-title">Crafted With<br /><em>Intention</em></h2>
+          <p class="about-body">
+            LUMINARY was born from a singular obsession: to transform dining into an experience that engages all senses. Our chefs draw from 12 global culinary traditions, reimagining them through a lens of restraint and precision.
+          </p>
+          <p class="about-body">
+            Every ingredient is sourced within 200 kilometres of our kitchen. Every technique is debated, refined, and perfected over months before it reaches your table. We don't serve food — we craft memories.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">12+</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Michelin Stars</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">47</span>
+              <span class="stat-label">Seasonal Ingredients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-wrap reveal-right">
+          <div class="about-img-frame">
+            <img src="/images/about.jpg" alt="Chef at work" loading="lazy" />
+          </div>
+          <div class="about-badge glass">
+            <span class="badge-icon">✦</span>
+            <span>Award Winning Chef</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MENU SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Curated Selection</p>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs reveal-up" id="menuTabs">
+        <!-- Tabs injected by JS -->
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       GALLERY SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Visual Story</p>
+        <h2 class="section-title">The <em>Gallery</em></h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev">‹</button>
+      <button class="lightbox-next" id="lightboxNext">›</button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="Gallery image" id="lightboxImg" />
+      </div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       REVIEWS SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">What Guests Say</p>
+        <h2 class="section-title">Guest <em>Reviews</em></h2>
+      </div>
+      <div class="reviews-slider-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- Injected by JS -->
+        </div>
+        <div class="reviews-controls">
+          <button class="slider-btn" id="prevReview">‹</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextReview">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT / LOCATION SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Visit <em>LUMINARY</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-card glass">
+            <h3>Make a Reservation</h3>
+            <p>For parties of 6 or more, call directly. We recommend booking at least 48 hours in advance.</p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <span>42, Bandra Kurla Complex,<br />Mumbai, MH 400051</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+91 98765 43210</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@luminaryrestaurant.com</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <strong>Hours</strong>
+                  <span>Tue–Sun: 12PM – 3PM, 7PM – 11PM<br />Monday: Closed</span>
+                </div>
+              </li>
+            </ul>
+            <a href="tel:+919876543210" class="btn btn-primary">Call to Reserve</a>
+          </div>
+        </div>
+        <div class="contact-map reveal-right">
+          <div class="map-frame glass">
+            <iframe
+              title="Restaurant Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.6494!2d72.8661!3d19.0607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAzJzM4LjUiTiA3MsKwNTEnNTguMCJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">LUMINARY</a>
+          <p>An avant-garde dining experience crafted for those who believe food is the highest art form.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter / X" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Private Dining</a></li>
+            <li><a href="#">Gift Vouchers</a></li>
+            <li><a href="#">Chef's Table</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in the Know</h4>
+          <p>Seasonal menus, exclusive events, and rare table openings — direct to your inbox.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button class="btn btn-primary btn-sm">Join</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 LUMINARY Fine Dining. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
